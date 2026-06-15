@@ -1,7 +1,6 @@
 "use client";
 
 import { Reveal } from '@/components/reveal';
-import Icon from '@/components/icons';
 
 export default function Projects({ data }) {
   return (
@@ -24,7 +23,6 @@ export default function Projects({ data }) {
               <div className="pc-stack">
                 {p.stack.map((s) => <span className="chip" key={s}>{s}</span>)}
               </div>
-              <span className="pc-cta mono">View case study <Icon.ArrowUpRight /></span>
             </Reveal>
           ))}
         </div>

@@ -528,6 +528,10 @@ button { font-family: inherit; }
 /* ---------------- Contact ---------------- */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 6vw, 80px); align-items: start; }
 .contact-left .section-title { margin: 14px 0 0; }
+.contact-simple { max-width: 620px; margin: 0 auto; text-align: center; }
+.contact-simple .section-title { margin: 14px 0 0; }
+.contact-simple .contact-blurb { margin-left: auto; margin-right: auto; }
+.contact-simple .contact-social { display: inline-flex; }
 .contact-blurb { color: var(--ink-2); font-size: 16.5px; margin: 24px 0 28px; max-width: 44ch; text-wrap: pretty; }
 .contact-email { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; color: var(--ink); padding-bottom: 22px; transition: color 0.2s; }
 .contact-email:hover { color: var(--accent); }

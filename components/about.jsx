@@ -17,7 +17,7 @@ export default function About({ data }) {
         </div>
         <div className="about-body">
           <Reveal as="span" className="kicker">01 — About</Reveal>
-          <Reveal><h2 className="section-title">Senior engineer for the<br /><span className="accent">agentic</span> era.</h2></Reveal>
+          <Reveal><h2 className="section-title">Engineering for the<br /><span className="accent">agentic</span> era.</h2></Reveal>
           <Reveal delay={80}><p className="about-text">{data.about}</p></Reveal>
           <Reveal delay={160}>
             <div className="stat-band">
